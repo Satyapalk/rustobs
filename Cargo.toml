@@ -1,0 +1,12 @@
+[package]
+name = "rustobs"
+version = "0.1.0"
+edition = "2024"
+description = "RustObs - an OBS-style capture/streaming studio UI built on GPUI"
+
+[dependencies]
+gpui = "0.3.0"
+gpui_platform = "0.3.0"
+
+[profile.release]
+opt-level = 2
